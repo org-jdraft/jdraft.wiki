@@ -9,7 +9,7 @@ Ultimately I built this tool for ME to use, and I want it to be comfortable for 
 
 So with that out of the way, what I am going to attempt to show is "real code" with respect to when I am writing this Wiki entry... not only that but it should represent the "Spirit" of what I am endeavoring to do, and not 
 
-Why JDraft (and not JavaParser+ or something)?
+## Why JDraft (and not JavaParser+ or something)?
 because the main focus of the tool isn't "Parsing", it has more to do with "drafting" (building code within a program) or "inspecting" (traversing a Syntax tree and asking questions) and lets JavaParser handle the parsing.  Basically it uses JavaParsers' data structures store the syntax, and provides tools for inspecting and manipulating JavaParser AST/CSTs.
 
 What purpose does it serve?
